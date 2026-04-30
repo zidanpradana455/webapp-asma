@@ -33,3 +33,22 @@ export interface QuizQuestion {
   correctAnswer: number;
   explanation: string;
 }
+
+export type AppView = 
+  | 'landing' 
+  | 'pre-test' 
+  | 'module-anamnesis' 
+  | 'module-pemeriksaan' 
+  | 'module-diagnosis' 
+  | 'module-tatalaksana' 
+  | 'post-test' 
+  | 'results' 
+  | 'cheatsheet';
+
+export interface UserProgress {
+  preTestCompleted: boolean;
+  preTestScore: number;
+  completedModules: string[];
+  postTestCompleted: boolean;
+  postTestScore: number;
+}
